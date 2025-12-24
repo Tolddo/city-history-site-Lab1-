@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Обратная связь</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a id="top"></a>
+
+<header>
+  <h1>Обратная связь</h1>
+  <p>Напишите сообщение</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="about.html">О разработчике</a></li>
+    <li><a href="history.html">История</a></li>
+    <li><a href="infrastructure.html">Инфраструктура</a></li>
+    <li><a href="culture.html">Культура</a></li>
+    <li><a href="contact.html">Обратная связь</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section>
+    <h2>Форма</h2>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Сообщение</legend>
+
+         <label for="name">Имя</label>
+<input id="name" name="name" type="text" required minlength="2"
+pattern="[A-Za-zА-Яа-яЁё\s-]{2,}" placeholder="Ваше имя">
+
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="name@example.com">
+
+          <label for="msg">Сообщение</label>
+<textarea id="msg" name="msg" required minlength="10" rows="5"
+pattern=".{10,}" placeholder="Текст сообщения"></textarea>
+
+
+        <button type="submit">Отправить</button>
+      </fieldset>
+    </form>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 Город Торез</p>
+  <a id="toTop" href="#top">Наверх</a>
+
+</footer>
+
+</body>
+</html>
